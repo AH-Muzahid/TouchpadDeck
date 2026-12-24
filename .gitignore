@@ -1,0 +1,6 @@
+*.exe
+*.msi
+*.pdb
+*.log
+target/
+.env*
