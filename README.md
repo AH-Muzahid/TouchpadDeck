@@ -13,11 +13,38 @@
 
 <br>
 
-### **[Download TouchpadDeck-Setup.exe (Free + 14-Day Pro Trial)](https://github.com/AH-Muzahid/TouchpadDeck/releases/latest/download/TouchpadDeck-Setup.exe)**
+### **[Download TouchpadDeck-Setup.exe — Free for Windows (3.52 MB)](https://github.com/AH-Muzahid/TouchpadDeck/releases/latest/download/TouchpadDeck-Setup.exe)**
 
-[Complete User Guide](USER_GUIDE.md) &nbsp;•&nbsp; [Touchpad Gesture Map](#complete-touchpad-command-map) &nbsp;•&nbsp; [Pricing & Editions](#editions--pricing) &nbsp;•&nbsp; [FAQ](#frequently-asked-questions) &nbsp;•&nbsp; [Report Issue](https://github.com/AH-Muzahid/TouchpadDeck/issues)
+[Screenshots](#screenshots) &nbsp;•&nbsp; [Complete User Guide](USER_GUIDE.md) &nbsp;•&nbsp; [Touchpad Gesture Map](#complete-touchpad-command-map) &nbsp;•&nbsp; [Editions & Pricing](#editions--pricing) &nbsp;•&nbsp; [FAQ](#frequently-asked-questions)
 
 </div>
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/settings-general.png" alt="TouchpadDeck General Settings and Operating Modes" />
+      <br /><sub><b>General &amp; Modes</b> — Quick Start, Smart Zones &amp; Full Deck</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/settings-live-pad.png" alt="TouchpadDeck Live Pad Visual Zone Tuner" />
+      <br /><sub><b>Live Pad Visualizer</b> — Tune Edge Widths &amp; Corner Zones</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/settings-edges.png" alt="TouchpadDeck Edge Sliders and Hold-to-Arm Controls" />
+      <br /><sub><b>Edge Sliders</b> — Hold-to-Arm, 5s/10s Window &amp; 3-Slot Top Bar</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/settings-license.png" alt="TouchpadDeck Editions and Features" />
+      <br /><sub><b>Free Core &amp; Pro</b> — Clean Edition Comparison &amp; Offline License</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -110,7 +137,7 @@ Windows Precision Touchpads are great at pointing and two-finger scrolling—but
 
 ## Editions & Pricing
 
-Start every download with a **full-access 14-day Pro Trial**—no sign-up, no email gate, and no credit card needed (plus a one-click **+7-day trial extend**). After the trial, TouchpadDeck smoothly falls back to **Free Core** with zero paywall lockouts on essential trackpad controls.
+**TouchpadDeck Free Core is free forever**—no account, no sign-up, and no credit card needed. New installations include Pro workflows unlocked initially so you can test **Window Snapping**, **5-Step Macros**, and **Game Auto-Pause** directly on your laptop (with an optional one-click extension inside the app if you need extra testing time). Afterwards, TouchpadDeck continues running on **Free Core** with zero lockouts on everyday trackpad controls.
 
 | Capability | Free Core (`$0`) | Pro Annual (`$4.99/yr`) | Pro Lifetime (`$14.99 once`) |
 |---|:---:|:---:|:---:|
