@@ -26,21 +26,21 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/screenshots/settings-general.png" alt="TouchpadDeck General Settings and Operating Modes" />
+      <img src="https://raw.githubusercontent.com/AH-Muzahid/TouchpadDeck/main/assets/screenshots/settings-general.png" alt="TouchpadDeck General Settings and Operating Modes" width="100%" />
       <br /><sub><b>General &amp; Modes</b> — Quick Start, Smart Zones &amp; Full Deck</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/screenshots/settings-live-pad.png" alt="TouchpadDeck Live Pad Visual Zone Tuner" />
+      <img src="https://raw.githubusercontent.com/AH-Muzahid/TouchpadDeck/main/assets/screenshots/settings-live-pad.png" alt="TouchpadDeck Live Pad Visual Zone Tuner" width="100%" />
       <br /><sub><b>Live Pad Visualizer</b> — Tune Edge Widths &amp; Corner Zones</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/screenshots/settings-edges.png" alt="TouchpadDeck Edge Sliders and Hold-to-Arm Controls" />
+      <img src="https://raw.githubusercontent.com/AH-Muzahid/TouchpadDeck/main/assets/screenshots/settings-edges.png" alt="TouchpadDeck Edge Sliders and Hold-to-Arm Controls" width="100%" />
       <br /><sub><b>Edge Sliders</b> — Hold-to-Arm, 5s/10s Window &amp; 3-Slot Top Bar</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/screenshots/settings-license.png" alt="TouchpadDeck Editions and Features" />
+      <img src="https://raw.githubusercontent.com/AH-Muzahid/TouchpadDeck/main/assets/screenshots/settings-license.png" alt="TouchpadDeck Editions and Features" width="100%" />
       <br /><sub><b>Free Core &amp; Pro</b> — Clean Edition Comparison &amp; Offline License</sub>
     </td>
   </tr>
